@@ -17,3 +17,8 @@ Welcome to my cybersecurity repository! Here, I document my walkthroughs, lab no
 | :--- | :--- | :--- | :--- |
 | **OSINT** | [Overheard at Breakfast](./OSINT/Overheard-at-Breakfast/README.md) | Gravatar OSINT, `md5sum`, `base64` | Easy |
 
+
+| Category | Room / Lab Name | Key Skills & Tools | Difficulty |
+| :--- | :--- | :--- | :--- |
+| **OSINT** | [Overheard at Breakfast](./OSINT/Overheard-at-Breakfast/README.md) | Gravatar OSINT, `md5sum`, `base64` | Easy |
+| **Web Security** | [CyberHeroes](./Web-Security/CyberHeroes/README.md) | Source Code Review, Client-Side Auth Bypass, `curl`, `grep` | Easy |
