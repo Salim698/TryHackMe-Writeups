@@ -13,9 +13,6 @@ Welcome to my cybersecurity repository! Here, I document my walkthroughs, lab no
 
 ## 📑 Completed Write-ups
 
-| Category | Room / Lab Name | Key Skills & Tools | Difficulty |
-| :--- | :--- | :--- | :--- |
-| **OSINT** | [Overheard at Breakfast](./OSINT/Overheard-at-Breakfast/README.md) | Gravatar OSINT, `md5sum`, `base64` | Easy |
 
 
 | Category | Room / Lab Name | Key Skills & Tools | Difficulty |
