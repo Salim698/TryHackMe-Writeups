@@ -18,3 +18,4 @@ Welcome to my cybersecurity repository! Here, I document my walkthroughs, lab no
 | **OSINT** | [Overheard at Breakfast](./OSINT/Overheard-at-Breakfast/README.md) | Gravatar OSINT, `md5sum`, `base64` | Easy |
 | **Web Security** | [CyberHeroes](./Web-Security/CyberHeroes/README.md) | Source Code Review, Client-Side Auth Bypass, `curl`, `grep` | Easy |
 | **Forensics** | [Handbook for the Recently Compromised](./Forensics/Handbook-for-the-Recently-Compromised/README.md) | EVTX analysis, Sysmon, PowerShell logs, `evtx_dump`, `grep`, `base64`, MITRE ATT&CK | Easy |
+| **Web Security** | [Authentication Anywhere](./Web-Security/Authentication-Anywhere/README.md) | IDOR, Session Cookies, `curl`, PHP | Easy |
