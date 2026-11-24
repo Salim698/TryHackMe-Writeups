@@ -1,4 +1,3 @@
-
 # 🛡️ TryHackMe Write-ups & Cybersecurity Labs
 
 Welcome to my cybersecurity repository! Here, I document my walkthroughs, lab notes, and methodologies across various domains of offensive and defensive security.
@@ -8,14 +7,14 @@ Welcome to my cybersecurity repository! Here, I document my walkthroughs, lab no
 * 💻 **Pentesting & Exploitation:** Payload generation (`msfvenom`), reverse shells, and post-exploitation (`Metasploit`).
 * 🌐 **Web Application Security:** Enumeration, vulnerability assessment, and exploitation.
 * 🐧 **Linux & Networking:** CLI automation, hashing, encoding, and network protocols.
+* 🕵️ **Digital Forensics & Log Analysis:** Windows event log (EVTX) analysis, Sysmon, PowerShell logging, and MITRE ATT&CK mapping.
 
 ---
 
 ## 📑 Completed Write-ups
 
-
-
 | Category | Room / Lab Name | Key Skills & Tools | Difficulty |
 | :--- | :--- | :--- | :--- |
 | **OSINT** | [Overheard at Breakfast](./OSINT/Overheard-at-Breakfast/README.md) | Gravatar OSINT, `md5sum`, `base64` | Easy |
 | **Web Security** | [CyberHeroes](./Web-Security/CyberHeroes/README.md) | Source Code Review, Client-Side Auth Bypass, `curl`, `grep` | Easy |
+| **Forensics** | [Handbook for the Recently Compromised](./Forensics/Handbook-for-the-Recently-Compromised/README.md) | EVTX analysis, Sysmon, PowerShell logs, `evtx_dump`, `grep`, `base64`, MITRE ATT&CK | Easy |
