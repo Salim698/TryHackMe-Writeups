@@ -9,6 +9,7 @@ Welcome to my cybersecurity repository! Here, I document my walkthroughs, lab no
 * 🐧 **Linux & Networking:** CLI automation, hashing, encoding, and network protocols.
 * 🕵️ **Digital Forensics & Log Analysis:** Windows event log (EVTX) analysis, Sysmon, PowerShell logging, and MITRE ATT&CK mapping.
 * 🌐 **Network Security:** Traffic analysis, IDS/IPS alert correlation, firewall filtering.
+* 🖥️ **Infrastructure Pentest:** Service enumeration, public exploit research, Metasploit, Linux privilege escalation.
 ---
 
 ## 📑 Completed Write-ups
