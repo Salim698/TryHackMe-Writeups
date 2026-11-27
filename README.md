@@ -22,3 +22,4 @@ Welcome to my cybersecurity repository! Here, I document my walkthroughs, lab no
 | **Network Security** | [Traffic Analysis Essentials](./Network-Security/Traffic-Analysis-Essentials/README.md) | IDS/IPS, Traffic Filtering, IP/Port Blocking | Easy |
 | **Network Security** | [Network Traffic Basics](./Network-Security/Network-Traffic-Basics/README.md) | NTA, Tap Placement, DNS Tunneling, TCP/IP Layers | Easy |
 | **Web Security** | [Checkmate Trainer](./Web-Security/Checkmate-Trainer/README.md) | Client-Side Logic Bypass, API Abuse, `curl` | Easy |
+| **Infrastructure Pentest** | [Vulnerability Research](./Infrastructure-Pentest/Vulnerability-Research/README.md) | Nmap, searchsploit, Metasploit, Privilege Escalation | Easy |
