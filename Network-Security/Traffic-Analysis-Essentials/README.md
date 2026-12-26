@@ -17,7 +17,7 @@ Correlating the Traffic Analyser flows with the IDS/IPS alert labels revealed tw
 
 **Blocked IPs:** `10.10.99.62`, `10.10.99.99`
 
-**🚩 Flag:** `THM{PACKET_MASTER}`
+**🚩 Flag:** `THM{...}` *(redacted)*
 
 ## 🔎 Level 2 — Blocking Malicious Ports
 This time, the task required identifying **3 destination ports** instead of IP addresses, to stop the server from getting re-compromised.
@@ -30,7 +30,7 @@ This time, the task required identifying **3 destination ports** instead of IP a
 
 **Blocked ports:** `4444`, `7777`, `2222`
 
-**🚩 Flag:** `THM{DETECTION_MASTER}`
+**🚩 Flag:** `THM{...}` *(redacted)*
 
 ## 💡 Lessons Learned
 - Correlate the Traffic Analyser (raw flows) against the IDS/IPS alert table rather than trusting alert labels alone — some labels (e.g. "Social Media Usage", "Protocol Other") are noise, while others (e.g. "Bad Traffic", "Metasploit Traffic") point directly to compromise.
