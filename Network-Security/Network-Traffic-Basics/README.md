@@ -27,14 +27,14 @@ A user clicked a phishing link, triggering an HTTP request to download a malicio
 
 **Correct tap placement:** `WP1` (Web Proxy) — every device's HTTP(S) traffic passes through the web proxy first, making it the single most efficient capture point for web traffic.
 
-**🚩 Flag:** `THM{FoundTheMalware}`
+**🚩 Flag:** `THM{...}` *(redacted)*
 
 ### Scenario 2 — DNS Infiltration (C2 via DNS TXT records)
 A compromised workstation received malicious C2 instructions smuggled inside DNS TXT record responses — a classic case of **DNS tunneling**.
 
 **Correct tap placement:** `SRV-DNS` (DNS Server) — all external DNS requests/responses for every host are handled by this server, making it the most efficient point to capture DNS traffic content (not just the logged query).
 
-**🚩 Flag:** `THM{C2CommandFound}`
+**🚩 Flag:** `THM{...}` *(redacted)*
 
 ## 💡 Lessons Learned
 - A network tap only reveals traffic that physically passes through its location — place it at the device sitting at the center of the specific flow you want to observe (web proxy for HTTP, DNS server for DNS, firewall for all North-South traffic).
