@@ -35,7 +35,7 @@ A web-based chess trainer presents a mate-in-one position. The front-end claims 
 **Client-Side Security Control Bypass:** The application attempted to enforce a business rule (preventing the winning move) entirely in client-side JavaScript. Since all client-side code is visible and fully controllable by the user, any check performed there can be bypassed by interacting with the backend API directly, skipping the browser UI altogether.
 
 ## 🚩 Flag
-`THM{cl13nt_s1d3_ch3ckm4t3}`
+`THM{...}` *(redacted)*
 
 ## 💡 Lessons Learned
 - Never trust client-side JavaScript to enforce security or business logic — it runs entirely under the attacker's control and can be read, modified, or bypassed at will.
